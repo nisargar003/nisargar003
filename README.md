@@ -78,8 +78,6 @@ class Nisarga {
 ### 🏦 Online Banking System
 `Java` `Spring Boot` `Spring Data JPA` `PostgreSQL`
 
-*Team project (TEAM-SIZE members). My part: WRITE-YOUR-OWN-PART-HERE*
-
 - RESTful backend for user registration, login and automatic bank account creation
 - APIs for deposit, withdrawal and fund transfer with balance updates
 - Global exception handling with `@RestControllerAdvice` and proper HTTP status codes
@@ -90,8 +88,6 @@ class Nisarga {
 ### 🛒 Electronics E-Commerce Web App
 `HTML` `CSS` `JavaScript`
 
-*Team project (TEAM-SIZE members). My part: WRITE-YOUR-OWN-PART-HERE*
-
 - Multi-page shopping site with signup/login, product catalogue, cart and wishlist
 - Product search and category filtering using DOM manipulation
 - Cart and wishlist with add, remove and total price, saved in `localStorage`
@@ -100,7 +96,7 @@ class Nisarga {
 ## 💼 Internships
 
 ### Java Full Stack Developer Trainee, QSpiders, Mysuru
-*MONTH YEAR – MONTH YEAR*
+*2025-2026*
 
 - Core Java: OOP concepts, arrays, strings and exception handling
 - JDBC applications with CRUD operations on a relational database
